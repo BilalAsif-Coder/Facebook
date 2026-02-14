@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-container-dashboard {
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+
+.main-container-dashboard > .navbar > .left-navbar > img {
+    height: 40px; 
+}
+
+
+.main-container-dashboard > .navbar > .left-navbar > input {
+    border-radius: 30px; 
+    padding: 7px 8px 9px ;
+    outline: none;
+    background-color: #eeeeee;
+    border: none;
+}
+
+
+
+
+
+
+
+
